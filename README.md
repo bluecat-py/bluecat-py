@@ -4,8 +4,8 @@ bluecat-py@wsl:~$ whoami
 Fathurrahim
 
 bluecat-py@wsl:~$ cat about.txt
-18 y/o tinkering with computers, code, and Linux. Currently studying Informatics at Poliban.
-Interested in backend development, systems, and eventually cybersecurity.
+A first semester student dabbling with servers, code, and Linux. Currently studying Informatics at Politeknik Negeri Banjarmasin.
+Interested in backend development, systems, and cyber security.
 
 bluecat-py@wsl:~$ cat status.txt
 still figuring it out.
