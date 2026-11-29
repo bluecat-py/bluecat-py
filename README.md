@@ -32,8 +32,8 @@ still figuring it out.
 ```markdown
 [x] Learn SQL
 [ ] Currently building : Study-tracker2
-[ ] Currently learning : JavaScript
-[ ] Next up            : Web Development
+[ ] Currently learning : Web Development
+[ ] Next up            : Networking
 ```
 
 
