@@ -45,13 +45,13 @@ still figuring it out.
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 27 hrs 22 mins
+Total Time: 28 hrs 51 mins
 
-Python      10 hrs 47 mins  ██████████░░░░░░░░░░░░░░░    39.44 %
-C           7 hrs 55 mins   ███████░░░░░░░░░░░░░░░░░░    28.93 %
-HTML        3 hrs 12 mins   ███░░░░░░░░░░░░░░░░░░░░░░    11.74 %
-SQL         2 hrs 51 mins   ███░░░░░░░░░░░░░░░░░░░░░░    10.45 %
-JavaScript  2 hrs 30 mins   ██░░░░░░░░░░░░░░░░░░░░░░░     9.14 %
+Python      12 hrs 10 mins  ███████████░░░░░░░░░░░░░░    42.22 %
+C           7 hrs 55 mins   ███████░░░░░░░░░░░░░░░░░░    27.44 %
+HTML        3 hrs 12 mins   ███░░░░░░░░░░░░░░░░░░░░░░    11.14 %
+SQL         2 hrs 51 mins   ██░░░░░░░░░░░░░░░░░░░░░░░     9.91 %
+JavaScript  2 hrs 30 mins   ██░░░░░░░░░░░░░░░░░░░░░░░     8.68 %
 ```
 
 <!--END_SECTION:waka-->
